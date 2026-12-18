@@ -13,7 +13,7 @@
 
 ### ⬇️ [GET CONSTANCE — $20 ON ITCH.IO](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen) ⬇️
 
-### 📦 [LATEST RELEASE — fix67](https://github.com/Crashkeyz/resurrected-AI/releases/latest) 📦
+### 📦 [LATEST RELEASE — fix68](https://github.com/Crashkeyz/resurrected-AI/releases/latest) 📦
 
 </div>
 
@@ -45,10 +45,14 @@ The public firmware is a **sealed public build** — what you flash is the finis
 
 ---
 
-## 🆕 What's new in fix67
+## 🆕 What's new in fix68
 
-**fix67 is live now** — the current sealed public build:
+**fix68 is live now** — the current sealed public build:
 
+- 🤖 **Robot voice deleted** — gone for good
+- 🎙️ **Clear-only sentence voice** — she speaks in clear sentences only
+- 🤫 **Text / silence** — read her in text, or keep her silent
+- 📖 **Offline novel** — her story continues offline
 - 🗄️ **Storage overhaul** — rebuilt storage layer for reliability
 - 🔑 **Key persistence** — license and API keys stay put
 - ✍️ **Sentence completion** — Constance finishes what you start
@@ -57,7 +61,7 @@ The public firmware is a **sealed public build** — what you flash is the finis
 - 🤫 **Quiet shush** mode
 - 🎵 **Soundtrack ears-passed** — final audio approved by Joey
 
-👉 **[Download fix67 from Releases](https://github.com/Crashkeyz/resurrected-AI/releases/tag/v2026-12-17-fix67)** — assets include `manifest.json` and `ResurrectedAI-app.bin`.
+👉 **[Download fix68 from Releases](https://github.com/Crashkeyz/resurrected-AI/releases/tag/v2026-12-17-fix68)** — assets include `manifest.json` and `ResurrectedAI-app.bin`.
 
 ---
 
@@ -66,7 +70,7 @@ The public firmware is a **sealed public build** — what you flash is the finis
 > **You need:** a LilyGO T-Embed CC1101 Plus, a USB-C cable, and your license key from itch.io.
 
 1. 🛒 **Buy Constance** on [itch.io](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen) — **$20 once**, and your **license key arrives instantly** with the download.
-2. ⬇️ **Download the firmware** — the fix67 sealed public build from the [latest release](https://github.com/Crashkeyz/resurrected-AI/releases/latest) (`manifest.json` + `ResurrectedAI-app.bin`), or the package from your itch.io purchase.
+2. ⬇️ **Download the firmware** — the fix68 sealed public build from the [latest release](https://github.com/Crashkeyz/resurrected-AI/releases/latest) (`manifest.json` + `ResurrectedAI-app.bin`), or the package from your itch.io purchase.
 3. 🔌 **Connect** the T-Embed to your computer with USB-C.
 4. 🎡 **Encoder wheel = boot:** press and hold the **encoder wheel** while plugging in / powering on to enter **boot/install mode**. Keep holding until the device is ready to flash.
 5. ⚡ **Flash** the sealed public build using the manifest/app bin and the install instructions included with your purchase. Don't unplug mid-flash.
