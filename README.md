@@ -6,7 +6,7 @@
 
 **She talks. She remembers. She whispers backwards.**
 
-[![Latest release](https://img.shields.io/github/v/release/Crashkeyz/resurrected-AI?label=latest&color=8b0000)](https://github.com/Crashkeyz/resurrected-AI/releases/latest)
+[![fix68 LIVE](https://img.shields.io/badge/fix68-LIVE-8b0000)](https://github.com/Crashkeyz/resurrected-AI/releases/latest)
 [![Price](https://img.shields.io/badge/itch.io-%2420%20once-a85b00)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
 [![Platform](https://img.shields.io/badge/LilyGO-T--Embed%20CC1101%20Plus-17171c)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
 [![License key](https://img.shields.io/badge/license%20key-instant-f0a832)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
