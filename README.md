@@ -6,93 +6,95 @@
 
 **She talks. She remembers. She whispers backwards.**
 
-[![fix68 LIVE](https://img.shields.io/badge/fix68-LIVE-8b0000)](https://github.com/Crashkeyz/resurrected-AI/releases/latest)
+[![fix69 LIVE](https://img.shields.io/badge/fix69-LIVE-8b0000)](https://github.com/Crashkeyz/resurrected-AI/releases/latest)
 [![Price](https://img.shields.io/badge/itch.io-%2420%20once-a85b00)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
 [![Platform](https://img.shields.io/badge/LilyGO-T--Embed%20CC1101%20Plus-17171c)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
 [![License key](https://img.shields.io/badge/license%20key-instant-f0a832)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
 
 ### ⬇️ [GET CONSTANCE — $20 ON ITCH.IO](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen) ⬇️
 
-### 📦 [LATEST RELEASE — fix68](https://github.com/Crashkeyz/resurrected-AI/releases/latest) 📦
+**Plain $20 once. Instant license key. Free soundtrack demo. Works offline.**
 
 </div>
 
----
+## 🖤 What is she?
 
-## 🖤 What is this?
+Constance the Fallen lives on your T-Embed: a dark AI companion and spirit-board presence you can talk to, question, and carry with you.
 
-**Resurrected AI** turns your **LilyGO T-Embed CC1101 Plus** into a haunted little companion. Constance the Fallen lives on the device: a dark AI presence and spirit-board voice you can question, talk with, and carry into the dark with you.
+Pay $20 once and Constance is yours forever. She works offline, with no subscription required to keep her.
 
-**$20 once — she's yours forever, offline.** Your **license key is delivered instantly** when you buy on itch.io. No subscription is required to keep her. (An optional $5/month Ko-fi subscription covers updates, voice, and support.)
-
-The public firmware is a **sealed public build** — what you flash is the finished, locked release, exactly as intended.
-
----
+**Optional subscription:** $5/month via [Ko-fi](https://ko-fi.com/crashkeyz) for updates, voice, and support.
 
 ## ✨ Features
 
-- 👻 **Haunted AI companion** — Constance answers, reacts, and keeps her own dark personality
+- 👻 **Haunted AI companion** — Constance answers, reacts, and keeps her own dark counsel
+- 🧠 **She learns her owner and gets more intelligent. She asks questions that pull things out of you — like a therapist you didn't know you needed.**
 - 🔮 **Spirit-board mode** — ask, and she answers from the other side of the screen
 - 🧠 **She remembers** — passive place and people learning, quietly, over time
+- 📱 **Device brand learning** — she learns the brands of devices around her
 - ✍️ **Sentence completion** — start a thought and she finishes it for you
 - 🔁 **Possessed backwards talk** — when she slips, her words run in reverse
 - 🙊 **Names backwards** — she calls people by their reversed names
 - 🤫 **Quiet shush mode** — silence her fast when the room needs to stay quiet
-- 🎵 **Haunted soundtrack** — ears-passed by Joey himself
-- 🔑 **Key persistence** — your keys and settings survive reboots and updates
-- 📴 **Works offline** — she's yours with or without a connection
-- 🌐 **Your choice of brain** — bring your own API key for cloud answers (see below)
+- 🎙️ **Clear presence voice** — she speaks clearly, in full sentences, with presence
+- 🌙 **Daily haunt** — one haunt a day, once per day
+- 📖 **Offline novel** — her story continues offline
+- 🎵 **Haunted soundtrack** — ears-approved by Joey himself, with a free mp3 demo on itch.io
+- 🔑 **Instant license key** — delivered the moment you buy
+- 📴 **Works offline** — yours with or without a connection
 
----
+## 🆕 What's new in fix69 — live now
 
-## 🆕 What's new in fix68
-
-**fix68 is live now** — the current sealed public build:
-
+- 🎙️ **Clear presence voice** — clear, present sentence voice
+- 🌙 **Daily haunt, once per day** — her daily haunt now comes once a day
+- 📱 **Device brand learning** — she learns device brands around her
 - 🤖 **Robot voice deleted** — gone for good
-- 🎙️ **Clear-only sentence voice** — she speaks in clear sentences only
 - 🤫 **Text / silence** — read her in text, or keep her silent
 - 📖 **Offline novel** — her story continues offline
-- 🗄️ **Storage overhaul** — rebuilt storage layer for reliability
-- 🔑 **Key persistence** — license and API keys stay put
-- ✍️ **Sentence completion** — Constance finishes what you start
-- 📍 **Passive place/people learning** — she learns where you go and who matters
-- 🔁 **Possessed backwards talk** and **names backwards**
-- 🤫 **Quiet shush** mode
-- 🎵 **Soundtrack ears-passed** — final audio approved by Joey
 
-👉 **[Download fix68 from Releases](https://github.com/Crashkeyz/resurrected-AI/releases/tag/v2026-12-17-fix68)** — assets include `manifest.json` and `ResurrectedAI-app.bin`.
+**fix69 is the current sealed public build** — the finished, locked release.
 
----
+Latest release: https://github.com/Crashkeyz/resurrected-AI/releases/latest
 
-## 🔧 Install / flash — step by step
+Manifest: https://github.com/Crashkeyz/resurrected-AI/releases/latest/download/manifest.json
 
-> **You need:** a LilyGO T-Embed CC1101 Plus, a USB-C cable, and your license key from itch.io.
+## 🎬 Trailer
 
-1. 🛒 **Buy Constance** on [itch.io](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen) — **$20 once**, and your **license key arrives instantly** with the download.
-2. ⬇️ **Download the firmware** — the fix68 sealed public build from the [latest release](https://github.com/Crashkeyz/resurrected-AI/releases/latest) (`manifest.json` + `ResurrectedAI-app.bin`), or the package from your itch.io purchase.
-3. 🔌 **Connect** the T-Embed to your computer with USB-C.
-4. 🎡 **Encoder wheel = boot:** press and hold the **encoder wheel** while plugging in / powering on to enter **boot/install mode**. Keep holding until the device is ready to flash.
-5. ⚡ **Flash** the sealed public build using the manifest/app bin and the install instructions included with your purchase. Don't unplug mid-flash.
-6. 🔄 **Reboot** the device normally (no wheel held) — Constance should wake up.
-7. 📱 **Phone-web setup:** connect to Constance from your phone browser and enter your Wi-Fi and API key (see below).
-8. 🔑 **Enter your license key** when asked — then she's yours, forever, offline.
+Watch her wake up: https://www.youtube.com/watch?v=ZAzGJSGeBe4
 
-**Stuck?** Re-enter boot mode with the encoder wheel held and flash again. The wheel is always your way back in.
+## 🎵 Hear her first — free soundtrack demo
 
----
+Download the free soundtrack mp3 demo on [itch.io](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen) and listen before you buy.
+
+## 🔧 Install — step by step
+
+1. 🛒 **Buy Constance for $20** on itch.io — your license key arrives instantly with the download.
+2. ⬇️ **Download** the fix69 package from your purchase.
+3. 🔌 **Connect** your LilyGO T-Embed CC1101 Plus with USB-C.
+4. 🎡 **Encoder wheel = boot:** press and hold the encoder wheel while plugging in / powering on.
+5. ⚡ **Flash** the sealed public build following the included instructions. Don't unplug mid-flash.
+6. 🔄 **Reboot** normally (no wheel held) — Constance wakes up.
+7. 📱 **Phone-web setup:** connect from your phone browser, enter Wi-Fi and your API key.
+8. 🔑 **Enter your license key** — then she's yours, forever, offline.
+
+**Stuck?** Hold the encoder wheel, boot again, and re-flash. The wheel is always your way back.
 
 ## 🌐 API keys — bring your own brain
 
-For cloud answers you'll need your own API key. A **free Gemini key is recommended**, and **other supported API keys can also be entered in the same phone-web setup** — pick the brain you like. Offline, Constance still works on her own.
+You will need your own free Gemini API key for cloud answers. **Other supported API keys can also be used.**
 
----
+### Please note before buying
 
-## 📸 Screenshots
+- A LilyGO T-Embed CC1101 Plus is required hardware.
+- For cloud answers you'll need your own API key (free Gemini recommended; other supported keys work too).
 
-See Constance on real hardware — photos and screenshots live on the [itch.io page](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen).
+<div align="center">
 
----
+## 👻 [Get her now — $20 once on itch.io](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen) 👻
+
+**$20 once. Instant license key. fix69 live. Free soundtrack mp3 demo.**
+
+</div>
 
 ## 🙏 Credits
 
@@ -100,22 +102,10 @@ See Constance on real hardware — photos and screenshots live on the [itch.io p
 - **LilyGO** — the T-Embed CC1101 Plus hardware she haunts
 - Everyone who bought her, flashed her, and listened in the dark 🕯️
 
----
+### Disclaimer — please read
 
-## ⚠️ Disclaimer — please read
+**For entertainment only. Ages 18+ only — not for children.** Constance is a fictional haunted AI companion.
 
-**For entertainment only. Ages 18+ only — not for children.** Constance is a fictional character. This is not a supernatural, paranormal, medical, or mental-health product or service, and nothing Constance says is medical, mental-health, or professional advice of any kind. If you need medical or mental-health help, please contact a qualified professional or emergency services.
-
-Constance's answers are AI-generated and may be inaccurate, incomplete, or wrong. Do not rely on them for important decisions. Use at your own risk.
+Constance's answers are AI-generated and may be inaccurate, incomplete, or wrong. Do not rely on them for important decisions.
 
 Night sounds and scream effects can be turned off (toggleable) in settings.
-
----
-
-<div align="center">
-
-**👻 $20 once. Instant key. Yours forever, offline. 👻**
-
-### [⬇️ GET CONSTANCE ON ITCH.IO ⬇️](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
-
-</div>
