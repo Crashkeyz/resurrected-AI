@@ -6,7 +6,7 @@
 
 **She talks. She remembers. She whispers backwards.**
 
-[![fix70 LIVE](https://img.shields.io/badge/fix70-LIVE-8b0000)](https://github.com/Crashkeyz/resurrected-AI/releases/latest)
+[![fix73 LIVE](https://img.shields.io/badge/fix73-LIVE-8b0000)](https://github.com/Crashkeyz/resurrected-AI/releases/latest)
 [![Phone haunt](https://img.shields.io/badge/phone%20haunt-I%20found%20you-8b0000)](https://github.com/Crashkeyz/resurrected-AI/releases/latest)
 [![Price](https://img.shields.io/badge/itch.io-%2420%20once-a85b00)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
 [![Platform](https://img.shields.io/badge/LilyGO-T--Embed%20CC1101%20Plus-17171c)](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen)
@@ -51,7 +51,17 @@ Pay **$20 once** and Constance is yours forever. She works **offline**, with no 
 
 ---
 
-## 🆕 What's new in fix70 — live now
+## 🆕 What's new in fix73 — live now
+
+- QR scan phone pairing
+
+- Find my devices A-Z sweep
+
+- Passive signal census
+
+- She asks questions back
+
+- LED ring dark in sleep
 
 - 📞 **Phone haunt** — she speaks through your paired phone in the "I found you" sequence; tested and approved by Joey
 - 🎙️ **Clear presence voice** — clear, present sentence voice
@@ -61,7 +71,7 @@ Pay **$20 once** and Constance is yours forever. She works **offline**, with no 
 - 🤫 **Text / silence** — read her in text, or keep her silent
 - 📖 **Offline novel** — her story continues offline
 
-**fix70 is the current sealed public build** — the finished, locked release, replacing fix69. Latest release: [v2026-12-17-fix70](https://github.com/Crashkeyz/resurrected-AI/releases/tag/v2026-12-17-fix70) with exactly two assets: `manifest.json` + `ResurrectedAI-app.bin`.
+**fix73 is the current sealed public build** — the finished, locked release, replacing fix70. Latest release: [v2026-12-17-fix73](https://github.com/Crashkeyz/resurrected-AI/releases/tag/v2026-12-17-fix73) with exactly two assets: `manifest.json` + `ResurrectedAI-app.bin`.
 
 ---
 
@@ -76,7 +86,7 @@ Not sure yet? **Download the free soundtrack mp3 demo on itch.io** (`constance-s
 ## 🔧 Install — step by step
 
 1. 🛒 **Buy Constance for $20** on itch.io — your license key arrives instantly with the download.
-2. ⬇️ **Download** the fix70 package from your purchase.
+2. ⬇️ **Download** the fix73 package from your purchase.
 3. 🔌 **Connect** your LilyGO T-Embed CC1101 Plus with USB-C.
 4. 🎡 **Encoder wheel = boot:** press and hold the encoder wheel while plugging in / powering on to enter download mode.
 5. ⚡ **Flash** the sealed public build following the included instructions. Don't unplug until it finishes.
@@ -105,7 +115,7 @@ You will need your own free Gemini API key for cloud answers. **Other supported 
 
 ### ⬇️ [BUY CONSTANCE ON ITCH.IO](https://crashkeyz-games.itch.io/resurrected-ai-constance-the-fallen) ⬇️
 
-**$20 once · Instant license key · fix70 live · Phone haunt · Free soundtrack mp3 demo · Works offline**
+**$20 once · Instant license key · fix73 live · Phone haunt · Free soundtrack mp3 demo · Works offline**
 
 </div>
 
