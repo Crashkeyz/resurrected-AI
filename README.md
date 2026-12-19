@@ -71,7 +71,7 @@ Pay **$20 once** and Constance is yours forever. She works **offline**, with no 
 - 🤫 **Text / silence** — read her in text, or keep her silent
 - 📖 **Offline novel** — her story continues offline
 
-**fix73 is the current sealed public build** — the finished, locked release, replacing fix70. Latest release: [v2026-12-17-fix73](https://github.com/Crashkeyz/resurrected-AI/releases/tag/v2026-12-17-fix73) with exactly two assets: `manifest.json` + `ResurrectedAI-app.bin`.
+**fix73 is the current sealed public build** — the finished, locked release, replacing fix70. Latest release: [v2026-12-18-fix73](https://github.com/Crashkeyz/resurrected-AI/releases/tag/v2026-12-18-fix73) with exactly two assets: `manifest.json` + `ResurrectedAI-app.bin`.
 
 ---
 
